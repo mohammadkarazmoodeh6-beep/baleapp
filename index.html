@@ -138,6 +138,14 @@ header{background:linear-gradient(115deg,var(--accent-upload),var(--accent-r1),v
 </style>
 </head>
 <body>
+  <div id="loginScreen" style="position:fixed;inset:0;background:#f3f4f6;z-index:99999;display:flex;align-items:center;justify-content:center;direction:rtl;font-family:Tahoma">
+  <div style="background:white;padding:30px;border-radius:15px;text-align:center;width:300px;box-shadow:0 4px 20px #0002">
+    <h2>ورود به داشبورد فروش</h2>
+    <p>رمز ورود را وارد کنید</p>
+    <input id="loginPassword" type="password" maxlength="6" inputmode="numeric" placeholder="رمز ۶ رقمی" style="padding:12px;width:90%;text-align:center">
+    <button onclick="if(document.getElementById('loginPassword').value==='123654'){document.getElementById('loginScreen').remove()}else{alert('رمز اشتباه است')}" style="margin-top:15px;padding:10px 25px;cursor:pointer">ورود</button>
+  </div>
+</div>
 <header><h1>داشبورد تحلیل فروش و پوشش مشتریان</h1><p>پردازش محلی و سریع فایل‌های فروش | ذخیره مستقل HTML و خروجی Excel</p><div class="theme-tools"><label for="themeSelect">انتخاب تم رنگی:</label><select id="themeSelect"><option value="warm">گرم و حرفه‌ای</option><option value="ocean">آبی اقیانوسی</option><option value="forest">سبز جنگلی</option><option value="violet">بنفش مدرن</option></select></div></header>
 <div id="printHeading" aria-hidden="true"></div><main>
 <section class="panel upload saved-hidden" id="uploadPanel">
